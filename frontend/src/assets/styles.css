@@ -224,9 +224,20 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .login-note { display: block; margin-top: 13px; color: #a1aab3; text-align: center; font-size: 10px; }
 .create-card { padding: 48px; }
 .create-icon { margin-top: 0; color: #1c9a76; background: #eaf8f3; }
-.create-card > p { margin-top: 16px; }
-.create-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 27px; }
-.create-actions .text-link { font-size: 11px; }
+.create-form-card .create-icon { margin-top: 27px; }
+.create-form-intro { margin: 11px 0 23px; color: #7a8795; font-size: 12px; line-height: 1.7; }
+.create-form { display: flex; flex-direction: column; }
+.create-form label { margin: 13px 0 7px; color: #3c4b5a; font-size: 11px; font-weight: 700; }
+.create-form label span { color: #929eaa; font-weight: 400; }
+.create-form input, .create-form select, .create-form textarea { width: 100%; border: 1px solid #e3e8ee; border-radius: 6px; outline: 0; color: var(--ink); background: white; font: 12px "DM Sans", sans-serif; transition: border-color .2s ease, box-shadow .2s ease; }
+.create-form input, .create-form select { height: 44px; padding: 0 12px; }
+.create-form textarea { min-height: 80px; padding: 11px 12px; resize: vertical; }
+.create-form input::placeholder, .create-form textarea::placeholder { color: #a9b2bc; }
+.create-form input:focus, .create-form select:focus, .create-form textarea:focus { border-color: #7799f4; box-shadow: 0 0 0 3px rgba(53,103,234,.09); }
+.create-submit { width: 100%; margin-top: 23px; }
+.create-feedback { margin: 15px 0 0; padding: 11px 12px; border-radius: 6px; color: #226b55; background: #eaf8f3; font-size: 11px; line-height: 1.6; }
+.create-privacy { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 17px 0 0; color: #9aa5b1; font-size: 10px; }
+.create-privacy svg { flex: 0 0 auto; }
 
 @media (max-width: 900px) {
   .container { width: min(100% - 48px, 720px); }
